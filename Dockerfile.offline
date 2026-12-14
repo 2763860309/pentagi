@@ -1,0 +1,13 @@
+# Offline overlay image for local development.
+# Reuses the last working PentAGI runtime and replaces only the locally built
+# backend binary and frontend assets, so no Docker Hub base image is required.
+FROM pentagi-local:dev
+
+USER root
+
+COPY --chown=pentagi:pentagi build/pentagi-local /opt/pentagi/bin/pentagi
+COPY --chown=pentagi:pentagi frontend/dist/ /opt/pentagi/fe/
+
+RUN chmod +x /opt/pentagi/bin/pentagi
+
+USER pentagi

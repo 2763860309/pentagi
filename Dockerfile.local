@@ -1,0 +1,11 @@
+FROM pentagi-official-base:local
+
+USER root
+
+COPY build/pentagi-local /opt/pentagi/bin/pentagi
+COPY frontend/dist/ /opt/pentagi/fe/
+
+RUN chmod +x /opt/pentagi/bin/pentagi && \
+    chown -R pentagi:pentagi /opt/pentagi/bin/pentagi /opt/pentagi/fe
+
+USER pentagi

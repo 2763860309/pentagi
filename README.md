@@ -1,5 +1,9 @@
 # PentAGI
 
+> **本仓库是 PentAGI 的二次开发分支（fork）**，改动集中在 Agent 编排与长任务可靠性：
+> 日志游标分页、子任务依赖图与并发调度、数据库租约与崩溃恢复、上下文预算。
+> 具体改动、验证结果与已知边界见 **[CHANGES_ZH.md](CHANGES_ZH.md)**。
+
 <div align="center" style="font-size: 1.5em; margin: 20px 0;">
     <strong>P</strong>enetration testing <strong>A</strong>rtificial <strong>G</strong>eneral <strong>I</strong>ntelligence
 </div>
